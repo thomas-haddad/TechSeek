@@ -1,0 +1,43 @@
+{
+  "target": 200,
+  "total": 200,
+  "sources": {
+    "dev.to": 93,
+    "css-tricks.com": 48,
+    "www.freecodecamp.org": 59
+  },
+  "discovery": {
+    "realpython.com": {
+      "candidates": 10,
+      "errors": {
+        "http_403": 3
+      }
+    },
+    "dev.to": {
+      "candidates": 350,
+      "errors": {}
+    },
+    "css-tricks.com": {
+      "candidates": 350,
+      "errors": {}
+    },
+    "www.freecodecamp.org": {
+      "candidates": 59,
+      "errors": {
+        "http_404": 1
+      }
+    },
+    "hackernoon.com": {
+      "candidates": 0,
+      "errors": {
+        "robots_blocked": 3
+      }
+    }
+  },
+  "scraping_errors": {
+    "http_403": 10,
+    "not_article": 30,
+    "too_short": 34,
+    "non_english": 1
+  }
+}
