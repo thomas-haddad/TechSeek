@@ -1,0 +1,5 @@
+# Library for building the web interface
+streamlit
+
+# Library for search autocomplete
+streamlit-searchbox==0.1.24

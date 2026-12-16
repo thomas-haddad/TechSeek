@@ -1,0 +1,240 @@
+/* Main application background */
+.stApp {
+    background-color: #0F172A;
+    color: #F8FAFC;
+}
+
+/* Main content area */
+.block-container {
+    max-width: 1100px;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+/* Application header */
+[data-testid="stHeader"] {
+    background-color: #0F172A;
+}
+
+/* Search engine name */
+.brand-title {
+    font-size: 58px;
+    font-weight: 800;
+    color: #60A5FA;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+/* Search engine description */
+.brand-subtitle {
+    color: #94A3B8;
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Fix the input direction */
+.stTextInput input,
+.stSelectbox input {
+    direction: ltr;
+    text-align: left;
+}
+
+/* Search input background */
+[data-baseweb="input"] {
+    background-color: #1E293B !important;
+    border-color: #334155 !important;
+    border-radius: 8px !important;
+}
+
+/* Input text color */
+[data-baseweb="input"] input {
+    background-color: transparent !important;
+    color: #F8FAFC !important;
+}
+
+/* Dropdown background */
+[data-baseweb="select"] > div {
+    background-color: #1E293B !important;
+    border-color: #334155 !important;
+    color: #F8FAFC !important;
+    border-radius: 8px !important;
+}
+
+/* Blue focus border */
+[data-baseweb="input"]:focus-within,
+[data-baseweb="select"] > div:focus-within {
+    border-color: #60A5FA !important;
+    box-shadow: 0 0 0 1px #60A5FA !important;
+}
+
+/* Dropdown menu */
+[data-baseweb="menu"] {
+    background-color: #1E293B !important;
+    color: #F8FAFC !important;
+}
+
+/* Dropdown options */
+[role="option"] {
+    background-color: #1E293B !important;
+    color: #F8FAFC !important;
+}
+
+/* Dropdown option hover effect */
+[role="option"]:hover {
+    background-color: #334155 !important;
+}
+
+/* Selected dropdown option */
+[role="option"][aria-selected="true"] {
+    background-color: #334155 !important;
+}
+
+/* Search container */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 16px;
+}
+
+/* Search form */
+[data-testid="stForm"] {
+    background-color: #172033;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+/* Search button */
+.stButton button,
+.stFormSubmitButton button {
+    background-color: #2563EB !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px;
+    min-height: 45px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+/* Search button hover effect */
+.stButton button:hover,
+.stFormSubmitButton button:hover {
+    background-color: #1D4ED8 !important;
+    color: white !important;
+}
+
+/* Search button focus effect */
+.stButton button:focus,
+.stFormSubmitButton button:focus {
+    background-color: #2563EB !important;
+    color: white !important;
+    outline: none !important;
+    box-shadow: 0 0 0 2px #93C5FD !important;
+}
+
+/* Search result card */
+.result-card {
+    background-color: #1E293B;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 16px;
+    transition: border-color 0.2s;
+}
+
+/* Result card hover effect */
+.result-card:hover {
+    border-color: #60A5FA;
+}
+
+/* Result rank */
+.result-rank {
+    color: #94A3B8;
+    font-size: 14px;
+}
+
+/* Result title */
+.result-title {
+    color: #60A5FA;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+/* Article URL */
+.result-url {
+    color: #34D399;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* Document snippet */
+.result-snippet {
+    color: #CBD5E1;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-top: 12px;
+    overflow-wrap: anywhere;
+}
+
+/* Matching score */
+.result-score {
+    color: #93C5FD;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* Article link button */
+.article-button {
+    display: inline-block;
+    background-color: #2563EB;
+    color: white !important;
+    text-decoration: none !important;
+    padding: 10px 18px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+/* Article button hover effect */
+.article-button:hover {
+    background-color: #1D4ED8;
+}
+
+/* Article button keyboard focus */
+.article-button:focus-visible {
+    outline: 2px solid #93C5FD;
+    outline-offset: 3px;
+}
+
+/* Highlight matching keywords */
+mark {
+    background-color: #FACC15;
+    color: #111827;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 600px) {
+
+    .brand-title {
+        font-size: 40px;
+    }
+
+    .brand-subtitle {
+        font-size: 15px;
+    }
+
+    .result-title {
+        font-size: 18px;
+    }
+
+    .result-card {
+        padding: 16px;
+    }
+}
